@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pipsync-latency-bench"
+version = "0.1.0"
+description = "Reproducible synthetic latency measurements for signal-routing pipelines."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+authors = [{ name = "pipsync.io" }]
+keywords = ["latency", "benchmark", "trading", "signals", "paper-trading"]
+
+[project.scripts]
+pipsync-latency-bench = "pipsync_latency_bench.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/pipsyncio/pipsync-latency-bench"
+
+[tool.setuptools.packages.find]
+where = ["src"]
