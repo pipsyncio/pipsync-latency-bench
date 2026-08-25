@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this synthetic latency harness or its methodology, please cite this release."
+title: "PipSync Latency Bench"
+type: software
+authors:
+  - name: "PipSync contributors"
+version: 0.1.0
+date-released: 2026-08-25
+repository-code: "https://github.com/pipsyncio/pipsync-latency-bench"
+url: "https://github.com/pipsyncio/pipsync-latency-bench/releases/tag/v0.1.0"
+license: Apache-2.0
+keywords:
+  - latency benchmark
+  - synthetic pipeline
+  - observability

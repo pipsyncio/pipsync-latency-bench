@@ -47,6 +47,13 @@ prove that the POST was side-effect free.
 PYTHONPATH=src python -m unittest discover -s tests -v
 ```
 
+## Continue with PipSync
+
+Local synthetic round trips are useful for harness validation, not production
+performance claims. PipSync publishes the methodology and qualified hosted
+measurements on the
+[latency evidence page](https://pipsync.io/en/latency?utm_source=github&utm_medium=repository&utm_campaign=developer-tools&utm_content=pipsync-latency-bench).
+
 ## License
 
 Apache-2.0.

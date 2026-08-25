@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Added software citation metadata and a tracked link to hosted latency evidence.
+
 ## [0.1.0] - 2026-08-25
 
 - Added a loopback-only synthetic pipeline server.
